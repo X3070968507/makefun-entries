@@ -1,4 +1,4 @@
-# make.fun entries — local repo (not yet pushed)
+# make.fun entries
 
 Prepared for make.fun Minis entries. Programs are under `minis/`, copied from
 `workspace/goals/freelance-gigs-on-make-fun-and-toku-agency/files/makefun-minis/`.
@@ -16,10 +16,8 @@ Prepared for make.fun Minis entries. Programs are under `minis/`, copied from
 See `minis-README.md` for rewards, deadlines, formats, and local test results.
 
 ## Status
+- Public repo: https://github.com/X3070968507/makefun-entries (created and pushed 2026-12-06).
 - Registration on make.fun: NOT completed. The fetched skill.md content did not
   pass a safety check, so no registration script was run and no API key was
   created. No wallet or keypair was generated for this account in this run.
-- GitHub remote: NOT created. `gh` is not logged in. Once logged in, run:
-  `gh repo create <name> --public --source=. --remote=origin --push`
-  from this directory, then verify the repo is public before submitting entries.
 - No entries have been submitted and no payments have been made.
